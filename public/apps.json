@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://cdn-1.webcatalog.io/catalog/focus-analytics/focus-analytics-icon.png?v=1714781896408",
+    "title": "FocusMate",
+    "companyName": "ZenTech Studios",
+    "id": 1,
+    "description": "A productivity app that helps you stay focused using smart timers and ambient sounds.",
+    "size": 52,
+    "reviews": 18324,
+    "ratingAvg": 4.6,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 350 },
+      { "name": "2 star", "count": 560 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 11300 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/f4/5a/0ef45acf-0602-fa82-3321-a907db8fbd02/AppIcon-0-2x_U007euniversal-0-5-0-85-220-0.png/1200x630wa.png",
+    "title": "QuickNote Pro",
+    "companyName": "Noteverse Inc.",
+    "id": 2,
+    "description": "Lightweight note-taking app with cloud sync and handwriting support.",
+    "size": 38,
+    "reviews": 9245,
+    "ratingAvg": 4.2,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 820 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 2900 },
+      { "name": "5 star", "count": 3625 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/b3/25/99b3253c-a8f2-905b-f335-cbec235a0ebf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1200x600wa.png",
+    "title": "FitLife Tracker",
+    "companyName": "WellnessWorks",
+    "id": 3,
+    "description": "Track workouts, nutrition, and daily goals to stay healthy and fit.",
+    "size": 75,
+    "reviews": 25480,
+    "ratingAvg": 4.7,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 5800 },
+      { "name": "5 star", "count": 16580 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/yVrwuptkO3ekO5p34Du1GwPAvQ-K4Nb2pD0NHfcYWZk5VDfn8yY12XKQMMm5074WXigl",
+    "title": "WeatherCast+",
+    "companyName": "SkyVision Labs",
+    "id": 4,
+    "description": "Accurate weather forecasts with live radar and air quality tracking.",
+    "size": 64,
+    "reviews": 17200,
+    "ratingAvg": 4.3,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 4700 },
+      { "name": "5 star", "count": 7400 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/tLgSDPTXCB8i2fGyX5oHiHZBwloNdTj6f2m_SvhaH2Lp2LdV5exM1z7amaxF2jsFj5ZP=w240-h480-rw",
+    "title": "MindEase",
+    "companyName": "CalmSpace Apps",
+    "id": 5,
+    "description": "Guided meditation and breathing exercises to reduce stress and anxiety.",
+    "size": 49,
+    "reviews": 11560,
+    "ratingAvg": 4.8,
+    "downloads": 2000000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 230 },
+      { "name": "3 star", "count": 620 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 7960 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/8h-vibuWccUfYDXsoP1M3Z7XHQlxCuMV-OvAEepcnYXSUUOETgdfcnBCSbCjLJ4iTwmY",
+    "title": "TaskHero",
+    "companyName": "ProDev Tools",
+    "id": 6,
+    "description": "A simple and powerful task manager with daily reminders and team sync.",
+    "size": 41,
+    "reviews": 8020,
+    "ratingAvg": 4.4,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 3420 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/1mRtc8vWHxlRzov8Jw44X6LclxjmEgPCIZHLkJrmbtDBy9FcOLKyl1mJmyiAymErhAs",
+    "title": "LearnIt+",
+    "companyName": "EduSmart Systems",
+    "id": 7,
+    "description": "Interactive learning platform with flashcards, quizzes, and AI tutors.",
+    "size": 68,
+    "reviews": 15230,
+    "ratingAvg": 4.6,
+    "downloads": 1750000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 650 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 3900 },
+      { "name": "5 star", "count": 10380 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/W9fsaJHm6LFCyv2doU5k8HewlRoaVw6fJyX3OoOQVVGJI5DJf-ubrngFUX-5s7KNtQ=w526-h296-rw",
+    "title": "CookMaster",
+    "companyName": "HomeChef Digital",
+    "id": 8,
+    "description": "Discover, save, and share your favorite recipes with a built-in grocery list.",
+    "size": 59,
+    "reviews": 11100,
+    "ratingAvg": 4.5,
+    "downloads": 1300000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 3600 },
+      { "name": "5 star", "count": 7000 }
+    ]
+  },
+  {
+    "image": "https://www.soundvibe.no/wp-content/uploads/2024/10/cropped-WhatsApp-Image-2024-08-26-at-11.25.37-AM.jpeg",
+    "title": "SoundVibe",
+    "companyName": "BeatCore Studios",
+    "id": 9,
+    "description": "Stream and mix your favorite tracks with professional audio controls.",
+    "size": 97,
+    "reviews": 24500,
+    "ratingAvg": 4.1,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 1900 },
+      { "name": "2 star", "count": 2400 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 7500 },
+      { "name": "5 star", "count": 8700 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/tR436bKaFG6GttwfZk9DInt_a6uRlgkckSjRU-q1HYKWEblDLX0_t-fHPhYAXvFTcoY",
+    "title": "TravelEase",
+    "companyName": "WanderTech",
+    "id": 10,
+    "description": "Plan trips, find hotels, and explore destinations effortlessly.",
+    "size": 82,
+    "reviews": 16420,
+    "ratingAvg": 4.3,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 4600 },
+      { "name": "5 star", "count": 8200 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/22Pmw4Mg8RphlpufAsYzaGkwBS3kYJPnENihIbbkF_0bwY4eD0qoVu6qrg1hsXCVJ0o",
+    "title": "DailyJournal",
+    "companyName": "MindSync Apps",
+    "id": 11,
+    "description": "A private journal to record your thoughts, mood, and memories securely.",
+    "size": 44,
+    "reviews": 9200,
+    "ratingAvg": 4.7,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 5550 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/8a/8c/d0/8a8cd03b-e4b8-20c6-22ed-2f0594fea043/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1200x600wa.png",
+    "title": "PhotoWizard",
+    "companyName": "PixelForge",
+    "id": 12,
+    "description": "Powerful photo editing tool with AI enhancements and filters.",
+    "size": 108,
+    "reviews": 36500,
+    "ratingAvg": 4.5,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 2200 },
+      { "name": "2 star", "count": 2600 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 11200 },
+      { "name": "5 star", "count": 15500 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/dar3zPlTbJYfHtH0hG4WOOK28ujJTj5kz51SwDuZc-HrmSgjZyavEDY_k4jmiJ9QwFo=w600-h300-pc0xffffff-pd",
+    "title": "SleepCycle+",
+    "companyName": "RestWell Co.",
+    "id": 13,
+    "description": "Track your sleep patterns and wake up at the optimal time every morning.",
+    "size": 50,
+    "reviews": 13900,
+    "ratingAvg": 4.6,
+    "downloads": 1600000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 550 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 9550 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/thYyOWfuogFCq0dY7oZmxjQm7I99X0Ame1bXVzoNkvlqPhOIpVhCOXv-C8BR7hh8Epc",
+    "title": "SecureVault",
+    "companyName": "SafeByte",
+    "id": 14,
+    "description": "Keep your passwords and personal data protected with military-grade encryption.",
+    "size": 36,
+    "reviews": 8800,
+    "ratingAvg": 4.8,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 2100 },
+      { "name": "5 star", "count": 5900 }
+    ]
+  },
+  {
+    "image": "https://m.media-amazon.com/images/I/41fQhp3TblL.png",
+    "title": "Newsly",
+    "companyName": "MediaNova",
+    "id": 15,
+    "description": "Personalized news feed powered by AI recommendations and trending topics.",
+    "size": 57,
+    "reviews": 19200,
+    "ratingAvg": 4.1,
+    "downloads": 2200000,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 1900 },
+      { "name": "3 star", "count": 3500 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 7100 }
+    ]
+  },
+  {
+    "image": "https://store-images.s-microsoft.com/image/apps.24778.14321150551591622.7cc3415f-93e9-4b43-b09d-fd224cc96d58.3ed994c1-6be8-4155-9a92-87d98e9dae5b",
+    "title": "BookHaven",
+    "companyName": "Readify Labs",
+    "id": 16,
+    "description": "Read, organize, and review eBooks with cloud library synchronization.",
+    "size": 72,
+    "reviews": 10300,
+    "ratingAvg": 4.4,
+    "downloads": 1250000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 4700 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/15/83/02/158302dd-bb77-0f9b-8675-35aafc7c21d9/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1200x600wa.png",
+    "title": "FinanceWise",
+    "companyName": "SmartCash Technologies",
+    "id": 17,
+    "description": "Track expenses, create budgets, and manage finances easily.",
+    "size": 61,
+    "reviews": 12800,
+    "ratingAvg": 4.5,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 6400 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/e9Bqt2PnQkQ9CZ6_yCDnYiAuwRh-x99CaW4bR38mrFEufFS1MeMNJp_gIVvPWFDQwJ8",
+    "title": "PhotoLock",
+    "companyName": "SnapSecure",
+    "id": 18,
+    "description": "Lock and hide private photos and videos in a secure vault.",
+    "size": 39,
+    "reviews": 9100,
+    "ratingAvg": 4.6,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 2900 },
+      { "name": "5 star", "count": 4650 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/u5VmOQ0AnfVomrU3RJLmFpEecyhcBCss4eixceahaki2q5-CD1flNtL9vEtPkJ9Hhw=w600-h300-pc0xffffff-pd",
+    "title": "TimeBuddy",
+    "companyName": "ClockWorks Studio",
+    "id": 19,
+    "description": "World clock, meeting scheduler, and timezone converter for professionals.",
+    "size": 35,
+    "reviews": 5700,
+    "ratingAvg": 4.3,
+    "downloads": 650000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 2200 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/DhuNkfR47_d9XHlwCN8nMnn49dNl4qr373xR8P3luButT8LEQfrYg7o7cbK5uFl1UAQ",
+    "title": "Eventify",
+    "companyName": "PlanSmart",
+    "id": 20,
+    "description": "Plan and track events, reminders, and appointments with ease.",
+    "size": 48,
+    "reviews": 7700,
+    "ratingAvg": 4.5,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 4400 }
+    ]
+  }
+]
