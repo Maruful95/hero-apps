@@ -1,10 +1,24 @@
 import React from "react";
 import logoImg from "../assets/logo.png";
-import contributeImg from "../assets/contribute.png"
+import contributeImg from "../assets/contribute.png";
 
 const Navbar = () => {
+  const links = (
+    <>
+      <li className="font-medium text-base">
+        <a>Home</a>
+      </li>
+      <li className="font-medium text-base">
+        <a>Apps</a>
+      </li>
+      <li className="font-medium text-base">
+        <a>Installation</a>
+      </li>
+    </>
+  );
+
   return (
-    <div className="navbar bg-base-100 shadow-sm px-[4%] max-lg:pr-[4%] max-lg:pl-[1.5%] bg-white">
+    <div className="navbar shadow-sm px-[4%] max-lg:pr-[4%] max-lg:pl-[1.5%] bg-white">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -28,42 +42,27 @@ const Navbar = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
-            <li>
-              <a>Home</a>
-            </li>
-            <li>
-              <a>Apps</a>
-            </li>
-            <li>
-              <a>Installation</a>
-            </li>
+            {links}
           </ul>
         </div>
         <div className="flex items-center gap-1">
           <img className="w-10 h-10" src={logoImg} alt="" />
-          <a className="font-bold text-base bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
+          <a className="font-bold text-base bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent ">
             HERO.IO
           </a>
         </div>
       </div>
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1">
-          <li className="font-medium text-base">
-            <a>Home</a>
-          </li>
-          <li className="font-medium text-base">
-            <a>Apps</a>
-          </li>
-          <li className="font-medium text-base">
-            <a>Installation</a>
-          </li>
-        </ul>
+        <ul className="menu menu-horizontal px-1">{links}</ul>
       </div>
       <div className="navbar-end">
-              <div className="bg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-sm px-4 py-3 flex items-center gap-2.5">
-                  <img className="w-5" src={contributeImg} alt="" />
-                  <a className="font-semibold text-base text-white">Contribute</a>
-        </div>
+        <a
+          href="https://github.com/Maruful95" target="_blank"
+          className="bg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-sm px-4 py-3 flex items-center gap-2.5 hover:from-[#5526c2] hover:to-[#8a56d3]"
+        >
+          <img className="w-5" src={contributeImg} alt="" />
+          <p className="font-semibold text-base text-white ">Contribute</p>
+        </a>
       </div>
     </div>
   );
