@@ -1,12 +1,19 @@
-import React from 'react';
-import Banner from '../HomePage/Banner';
+import React from "react";
+import Banner from "../HomePage/Banner";
+import Hero from "./Hero";
+import TrendingApps from "./TrendingApps";
+import { useLoaderData } from "react-router";
 
 const Home = () => {
-    return (
-        <div>
-            <Banner></Banner>
-        </div>
-    );
+  const appJsonData = useLoaderData();
+
+  return (
+    <div>
+      <Banner></Banner>
+      <Hero></Hero>
+      <TrendingApps appJsonData={appJsonData}></TrendingApps>
+    </div>
+  );
 };
 
 export default Home;

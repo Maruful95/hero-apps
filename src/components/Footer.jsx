@@ -4,7 +4,7 @@ import logoImg from "../assets/logo.png";
 const Footer = () => {
   return (
     <div>
-      <footer className="footer sm:footer-horizontal bg-[#011020] text-neutral-content px-[4%] py-10 mt-20 justify-between border-b-1 border-gray-600">
+      <footer className="footer sm:footer-horizontal bg-[#011020] text-neutral-content px-[4%] py-10 mt-10 sm:mt-20 justify-between border-b-1 border-gray-600">
         <aside className="flex items-center">
           <img className="w-10" src={logoImg} alt="" />
           <h2 className="text-base font-bold text-white">HERO.IO</h2>
