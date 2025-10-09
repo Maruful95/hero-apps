@@ -1,5 +1,6 @@
 import React from "react";
 import AppCard from "../AppCard";
+import { NavLink } from "react-router-dom";
 
 const TrendingApps = ({ appJsonData }) => {
   return (
@@ -18,9 +19,9 @@ const TrendingApps = ({ appJsonData }) => {
         ))}
       </div>
       <div className="mt-5 sm:mt-10 text-center">
-        <button className="font-semibold text-base text-white bg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-sm px-7 py-3 hover:from-[#5526c2] hover:to-[#8a56d3]">
+        <NavLink to="/Apps" className="font-semibold text-base text-white bg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-sm px-7 py-3 hover:from-[#5526c2] hover:to-[#8a56d3]">
           Show All
-        </button>
+        </NavLink>
       </div>
     </div>
   );

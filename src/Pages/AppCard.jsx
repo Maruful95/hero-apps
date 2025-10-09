@@ -6,7 +6,7 @@ const AppCard = ({ app }) => {
   const { image, title, downloads, ratingAvg } = app;
 
   return (
-    <div className="p-5 bg-white rounded-sm shadow-md">
+    <div className="p-5 bg-white rounded-sm shadow-md hover:shadow-lg hover:scale-[1.03] transition-transform">
       <img
         className="bg-gray-100 rounded-lg mb-5 w-full mx-auto h-45"
         src={image}

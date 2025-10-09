@@ -1,18 +1,37 @@
 import React from "react";
 import logoImg from "../assets/logo.png";
 import contributeImg from "../assets/contribute.png";
+import { NavLink } from "react-router-dom";
 
 const Navbar = () => {
   const links = (
     <>
-      <li className="font-medium text-base">
-        <a>Home</a>
+      <li className="font-medium text-base hover:bg-gray-200 px-2 rounded-sm">
+        <NavLink
+          to="/"
+          end
+          className={({ isActive }) =>
+            isActive
+              ? "border-b-2 border-violet-600 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent"
+              : ""
+          }
+        >
+          Home
+        </NavLink>
       </li>
-      <li className="font-medium text-base">
-        <a>Apps</a>
+      <li className="font-medium text-base hover:bg-gray-200 px-2 rounded-sm">
+        <NavLink to="/Apps" className={({ isActive }) =>
+            isActive
+              ? "border-b-2 border-violet-600 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent"
+              : ""
+          }>Apps</NavLink>
       </li>
-      <li className="font-medium text-base">
-        <a>Installation</a>
+      <li className="font-medium text-base hover:bg-gray-200 px-2 rounded-sm">
+        <NavLink to="/Installation" className={({ isActive }) =>
+            isActive
+              ? "border-b-2 border-violet-600 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent"
+              : ""
+          }>Installation</NavLink>
       </li>
     </>
   );
@@ -45,24 +64,25 @@ const Navbar = () => {
             {links}
           </ul>
         </div>
-        <div className="flex items-center gap-1">
+        <NavLink to="/" className="flex items-center gap-1">
           <img className="w-10 h-10" src={logoImg} alt="" />
-          <a className="font-bold text-base bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent ">
+          <h2 className="font-bold text-base bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent ">
             HERO.IO
-          </a>
-        </div>
+          </h2>
+        </NavLink>
       </div>
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1">{links}</ul>
+        <ul className="flex gap-6">{links}</ul>
       </div>
       <div className="navbar-end">
-        <a
-          href="https://github.com/Maruful95" target="_blank"
+        <h2
+          href="https://github.com/Maruful95"
+          target="_blank"
           className="bg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-sm px-4 py-3 flex items-center gap-2.5 hover:from-[#5526c2] hover:to-[#8a56d3]"
         >
           <img className="w-5" src={contributeImg} alt="" />
           <p className="font-semibold text-base text-white ">Contribute</p>
-        </a>
+        </h2>
       </div>
     </div>
   );
