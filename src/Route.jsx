@@ -14,22 +14,22 @@ export const router = createBrowserRouter([
     element: <Root></Root>,
     children: [
       {
-        loader: () => fetch("/public/apps.json"),
+        loader: () => fetch("/apps.json"),
         path: "/",
         element: <Home></Home>,
       },
       {
-        loader: () => fetch("/public/apps.json"),
+        loader: () => fetch("/apps.json"),
         path: "/Apps",
         element: <AllApps></AllApps>,
       },
       {
         path: "/MyInstallation",
-        loader: () => fetch("/public/apps.json"),
+        loader: () => fetch("/apps.json"),
         element: <MyInstallation></MyInstallation>,
       },
       {
-        loader: () => fetch("/public/apps.json"),
+        loader: () => fetch("/apps.json"),
         path: "/AppDetails/:id",
         element: <AppDetails></AppDetails>,
       },
