@@ -75,14 +75,14 @@ const Navbar = () => {
         <ul className="flex gap-6">{links}</ul>
       </div>
       <div className="navbar-end">
-        <h2
+        <a
           href="https://github.com/Maruful95"
           target="_blank"
           className="bg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-sm px-4 py-3 flex items-center gap-2.5 hover:from-[#5526c2] hover:to-[#8a56d3]"
         >
           <img className="w-5" src={contributeImg} alt="" />
           <p className="font-semibold text-base text-white ">Contribute</p>
-        </h2>
+        </a>
       </div>
     </div>
   );
