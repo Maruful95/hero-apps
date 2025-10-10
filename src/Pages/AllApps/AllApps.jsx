@@ -10,6 +10,16 @@ const AllApps = () => {
   const loading = navigation.state === "loading";
 
   const [search, setSearch] = useState("");
+  const [searchLoading, setSearchLoading] = useState(false);
+
+  const handleSearch = (e) => {
+    setSearch(e.target.value);
+    setSearchLoading(true);
+
+    setTimeout(() => {
+      setSearchLoading(false);
+    }, 150);
+  };
 
   const filteredApps = appJsonData.filter((app) =>
     app.title.toLowerCase().includes(search.toLowerCase())
@@ -50,12 +60,13 @@ const AllApps = () => {
             <input
               type="search"
               placeholder="Search Apps"
-              onChange={(e) => setSearch(e.target.value)}
+              value={search}
+              onChange={handleSearch}
             />
           </label>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 max-sm:px-[3%]">
-          {loading ? (
+          {searchLoading ? (
             <Spinner></Spinner>
           ) : filteredApps.length > 0 ? (
             filteredApps.map((app) => <AppCard key={app.id} app={app} />)

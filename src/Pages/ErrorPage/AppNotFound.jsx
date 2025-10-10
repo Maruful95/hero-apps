@@ -15,7 +15,7 @@ const AppNotFound = () => {
       </p>
       <button
         onClick={() => {
-          navigate(-2);
+          navigate("/Apps");
         }}
         className="bg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-sm px-6 py-3 flex items-center gap-2.5 hover:from-[#5526c2] hover:to-[#8a56d3] text-base font-semibold text-white"
       >
