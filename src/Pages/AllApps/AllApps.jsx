@@ -1,9 +1,14 @@
 import React, { useState } from "react";
 import AppCard from "../AppCard";
 import { useLoaderData } from "react-router";
+import { useNavigation } from "react-router-dom";
+import Spinner from "../../Components/Spinner";
 
 const AllApps = () => {
   const appJsonData = useLoaderData();
+  const navigation = useNavigation();
+  const loading = navigation.state === "loading";
+
   const [search, setSearch] = useState("");
 
   const filteredApps = appJsonData.filter((app) =>
@@ -50,7 +55,9 @@ const AllApps = () => {
           </label>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 max-sm:px-[3%]">
-          {filteredApps.length > 0 ? (
+          {loading ? (
+            <Spinner></Spinner>
+          ) : filteredApps.length > 0 ? (
             filteredApps.map((app) => <AppCard key={app.id} app={app} />)
           ) : (
             <div className="text-center col-span-4">

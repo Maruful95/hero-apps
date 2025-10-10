@@ -19,7 +19,11 @@ const TrendingApps = ({ appJsonData }) => {
         ))}
       </div>
       <div className="mt-5 sm:mt-10 text-center">
-        <NavLink to="/Apps" className="font-semibold text-base text-white bg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-sm px-7 py-3 hover:from-[#5526c2] hover:to-[#8a56d3]">
+        <NavLink
+          onClick={() => window.scrollTo(0, 0)}
+          to="/Apps"
+          className="font-semibold text-base text-white bg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-sm px-7 py-3 hover:from-[#5526c2] hover:to-[#8a56d3]"
+        >
           Show All
         </NavLink>
       </div>
