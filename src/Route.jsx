@@ -5,16 +5,14 @@ import ErrorPage from "./Pages/ErrorPage/ErrorPage";
 import Home from "./Pages/HomePage/Home";
 import AllApps from "./Pages/AllApps/AllApps";
 import AppDetails from "./Pages/AppDetails";
+import AppNotFound from "./Pages/ErrorPage/AppNotFound";
+import MyInstallation from "./Pages/MyInstallation/MyInstallation";
 
 export const router = createBrowserRouter([
   {
     path: "/",
     element: <Root></Root>,
     children: [
-      {
-        path: "*",
-        element: <ErrorPage></ErrorPage>,
-      },
       {
         loader: () => fetch("/public/apps.json"),
         path: "/",
@@ -26,9 +24,22 @@ export const router = createBrowserRouter([
         element: <AllApps></AllApps>,
       },
       {
+        path: "/MyInstallation",
+        loader: () => fetch("/public/apps.json"),
+        element: <MyInstallation></MyInstallation>,
+      },
+      {
         loader: () => fetch("/public/apps.json"),
         path: "/AppDetails/:id",
         element: <AppDetails></AppDetails>,
+      },
+      {
+        path: "/AppNotFound",
+        element: <AppNotFound></AppNotFound>,
+      },
+      {
+        path: "*",
+        element: <ErrorPage></ErrorPage>,
       },
     ],
   },

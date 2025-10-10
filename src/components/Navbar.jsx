@@ -27,7 +27,7 @@ const Navbar = () => {
           }>Apps</NavLink>
       </li>
       <li className="font-medium text-base hover:bg-gray-200 px-2 rounded-sm">
-        <NavLink to="/Installation" className={({ isActive }) =>
+        <NavLink to="/MyInstallation" className={({ isActive }) =>
             isActive
               ? "border-b-2 border-violet-600 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent"
               : ""

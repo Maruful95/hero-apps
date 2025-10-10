@@ -1,5 +1,5 @@
-import React from "react";
-import { useLoaderData, useParams } from "react-router-dom";
+import React, { useState } from "react";
+import { Navigate, useLoaderData, useParams } from "react-router-dom";
 import downloadImg from "../assets/icon-downloads.png";
 import ratingImg from "../assets/icon-ratings.png";
 import reviewImg from "../assets/icon-review.png";
@@ -11,11 +11,22 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import Swal from "sweetalert2";
+import withReactContent from "sweetalert2-react-content";
+
+const MySwal = withReactContent(Swal);
 
 const AppDetails = () => {
   const { id } = useParams();
   const appData = useLoaderData();
-  const app = appData.find((app) => app.id === parseInt(id));
+  const numericId = Number(id);
+  if (isNaN(numericId)) {
+    return <Navigate to="/AppNotFound" />;
+  }
+  const app = appData.find((app) => app.id === numericId);
+  if (!app) {
+    return <Navigate to="/AppNotFound"></Navigate>;
+  }
 
   const {
     image,
@@ -29,11 +40,44 @@ const AppDetails = () => {
     ratings,
   } = app;
 
+  const getInstalledApps = () => {
+    const installedApp = localStorage.getItem("installedAppList");
+    if (installedApp) {
+      const installedApps = JSON.parse(installedApp);
+      return installedApps;
+    } else {
+      return [];
+    }
+  };
+
+  const [installed, setInstalled] = useState(() => {
+    const installedApps =
+      JSON.parse(localStorage.getItem("installedAppList")) || [];
+    return installedApps.includes(id);
+  });
+
+  const handleInstall = (id) => {
+    const installedApp = getInstalledApps();
+
+    if (!installedApp.includes(id)) {
+      installedApp.push(id);
+      const installedAppsData = JSON.stringify(installedApp);
+      localStorage.setItem("installedAppList", installedAppsData);
+      setInstalled(true);
+      MySwal.fire({
+        title: "App Installed!",
+        text: `${title} has been successfully installed.`,
+        icon: "success",
+        confirmButtonColor: "#00D390",
+      });
+    }
+  };
+
   return (
     <div className="max-w-11/12 mx-auto mt-20">
-      <div className="flex flex-col sm:flex-row items-center gap-10 mb-[30px]">
+      <div className="flex flex-col sm:flex-row items-center gap-10 mb-9">
         <img
-          className="h-[250px] w-[350px] sm:h-[350px] sm:w-[450px] shadow-md"
+          className="h-[230px] w-[350px] sm:h-[330px] sm:w-[480px] shadow-md"
           src={image}
           alt=""
         />
@@ -91,8 +135,16 @@ const AppDetails = () => {
             </div>
           </div>
           <div className="max-sm:text-center">
-            <button className="hover:bg-[#00a672] hover:scale-[1.02] transition-transform bg-[#00D390] rounded-sm px-5 py-2 font-semibold text-xl text-white">
-              Install Now ({size} MB)
+            <button
+              onClick={() => handleInstall(id)}
+              disabled={installed}
+              className={` transition-transform rounded-sm px-5 py-2 font-semibold text-xl text-white ${
+                installed
+                  ? "cursor-not-allowed bg-gradient-to-r from-[#009d6b] to-[#00553a]"
+                  : "hover:from-[#00a477] hover:to-[#013625] hover:scale-[1.02] bg-gradient-to-r from-[#00D390] to-[#01865c]"
+              }`}
+            >
+              {installed ? `Installed` : `Install Now (${size} MB)`}
             </button>
           </div>
         </div>
@@ -137,7 +189,9 @@ const AppDetails = () => {
           Description
         </h2>
         {description.split("\n").map((line) => (
-          <p className="font-normal text-base sm:text-xl text-[#627382] mb-8">{line}</p>
+          <p className="font-normal text-base sm:text-xl text-[#627382] mb-8">
+            {line}
+          </p>
         ))}
       </div>
     </div>

@@ -1,9 +1,14 @@
-import React from "react";
+import React, { useState } from "react";
 import AppCard from "../AppCard";
 import { useLoaderData } from "react-router";
 
 const AllApps = () => {
   const appJsonData = useLoaderData();
+  const [search, setSearch] = useState("");
+
+  const filteredApps = appJsonData.filter((app) =>
+    app.title.toLowerCase().includes(search.toLowerCase())
+  );
 
   return (
     <div className="mt-10 sm:mt-20 max-w-11/12 mx-auto ">
@@ -18,7 +23,7 @@ const AllApps = () => {
       <div className="mt-5 sm:mt-10">
         <div className="flex items-center justify-between mb-2 sm:mb-4">
           <h2 className="text-sm sm:text-2xl font-semibold text-[#001931]">
-            ({appJsonData.length}) Apps Found
+            ({filteredApps.length}) Apps Found
           </h2>
           <label className="input bg-transparent max-sm:w-[45%]">
             <svg
@@ -37,13 +42,23 @@ const AllApps = () => {
                 <path d="m21 21-4.3-4.3"></path>
               </g>
             </svg>
-            <input type="search" placeholder="Search Apps" />
+            <input
+              type="search"
+              placeholder="Search Apps"
+              onChange={(e) => setSearch(e.target.value)}
+            />
           </label>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 max-sm:px-[3%]">
-          {appJsonData.map((app) => (
-            <AppCard key={app.id} app={app}></AppCard>
-          ))}
+          {filteredApps.length > 0 ? (
+            filteredApps.map((app) => <AppCard key={app.id} app={app} />)
+          ) : (
+            <div className="text-center col-span-4">
+              <p className="text-center text-[#627382] text-lg mt-10">
+                No apps found.
+              </p>
+            </div>
+          )}
         </div>
       </div>
     </div>
